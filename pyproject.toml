@@ -1,0 +1,17 @@
+[project]
+name = "pid-manual-tunning"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "control>=0.10.2",
+    "jupyterlab>=4.4.6",
+    "matplotlib>=3.10.5",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.9",
+]
